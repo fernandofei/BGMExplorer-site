@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BGMExplorer — Support</title>
+  <meta name="description" content="Official support page and FAQ for BGMExplorer, a native macOS file manager.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <p class="brand-title">BGMExplorer</p>
+        <p class="brand-sub">Native File Manager for macOS</p>
+      </div>
+      <nav aria-label="Primary">
+        <a href="index.html" class="active">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <span class="badge">macOS 14+ • Apple Silicon &amp; Intel</span>
+        <h1>BGMExplorer Support</h1>
+        <p>
+          <strong>BGMExplorer</strong> is a fast, native macOS file manager combining predictable
+          keyboard navigation, a persistent collapsible directory tree, editable address bar,
+          dual-pane Split View, native Quick Look preview, multi-tab embedded terminal
+          (local shell, SSH, and Serial console), SFTP/SCP remote file transfers,
+          network shares (SMB, NFS, AFP, WebDAV), and cross-platform LAN QR file sharing.
+        </p>
+        <p class="muted">
+          Created by Fernando Morgado Leitao (aka BigMilk).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <p class="faq-q">1. How do I grant access to protected folders on macOS?</p>
+          <p class="faq-a">
+            Open <strong>BGMExplorer &rarr; Disk Access &amp; Permissions</strong> (or click the shield icon
+            in the status bar). You can choose either <strong>Full Disk Access</strong> in macOS System Settings
+            to browse your entire Mac, or stay in <strong>Selected Folders Only</strong> mode and authorize
+            individual folders on demand.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">2. What are the default keyboard shortcuts?</p>
+          <p class="faq-a">
+            <kbd>Enter</kbd> opens folders or files, <kbd>Backspace</kbd> goes up one level,
+            <kbd>F2</kbd> renames inline while preserving the extension,
+            <kbd>&#8984;X</kbd> / <kbd>&#8984;V</kbd> cuts and pastes (<kbd>Esc</kbd> cancels cut),
+            <kbd>Space</kbd> opens floating Quick Look, <kbd>&#8984;L</kbd> edits the address bar,
+            and <kbd>&#8984;\</kbd> or <kbd>F3</kbd> toggles Split View.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">3. How do I connect via SFTP/SCP, SSH, or Serial Console?</p>
+          <p class="faq-a">
+            Press <kbd>&#8679;&#8984;K</kbd> (or click the network icon in the toolbar) to open the
+            <strong>Connection Manager</strong>. Existing hosts from <code>~/.ssh/config</code> and private
+            keys in <code>~/.ssh/</code> are detected automatically. You can also generate Ed25519 keys,
+            configure ProxyJump or local port forwards, or open a Serial Console on any
+            <code>/dev/cu.*</code> device.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">4. How do I connect to other computers or share files with mobile devices?</p>
+          <p class="faq-a">
+            Press <kbd>&#8984;K</kbd> to mount Windows, macOS, Linux, or NAS network shares via SMB, NFS,
+            AFP, or WebDAV. To exchange files with iPhone, Android, Windows, Linux, or another Mac over
+            your local Wi-Fi without installing any app, press <kbd>&#8679;&#8984;S</kbd> to start
+            <strong>LAN File Sharing</strong> with a QR code and optional PIN.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">5. Does BGMExplorer upload my files, SSH keys, or usage data?</p>
+          <p class="faq-a">
+            No. BGMExplorer collects zero analytics, telemetry, or personal data. All files, settings,
+            SSH keys, and optional macOS Keychain passwords remain strictly on your device or local network.
+            Read the full <a href="privacy.html">Privacy Policy</a> for details.
+          </p>
+        </div>
+      </section>
+
+      <section class="card contact-box">
+        <h2>Contact &amp; Bug Reports</h2>
+        <p>
+          Need help, found a bug, or have a feature suggestion? Send an email including your macOS
+          version and a brief description of the issue:
+        </p>
+        <p>
+          <a class="email-link" href="mailto:fmleitaobr@gmail.com">fmleitaobr@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Fernando Morgado Leitao (aka BigMilk)</span>
+      <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>

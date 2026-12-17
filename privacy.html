@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BGMExplorer — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for BGMExplorer for macOS.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <p class="brand-title">BGMExplorer</p>
+        <p class="brand-sub">Native File Manager for macOS</p>
+      </div>
+      <nav aria-label="Primary">
+        <a href="index.html">Support</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <article class="card">
+        <h1>Privacy Policy</h1>
+        <p class="muted">
+          <strong>Effective Date:</strong> December 17, 2026<br>
+          <strong>App:</strong> BGMExplorer (<code>com.bgm.BGMExplorer</code>)<br>
+          <strong>Developer:</strong> Fernando Morgado Leitao (aka BigMilk)
+        </p>
+
+        <h3>1. No Data Collection</h3>
+        <p>
+          <strong>BGMExplorer does not collect, store on external servers, sell, or share any personal
+          information, usage analytics, telemetry, crash reports, or file contents.</strong>
+          The application operates locally on your Mac and contains zero third-party analytics SDKs,
+          advertising frameworks, or tracking tools.
+        </p>
+
+        <h3>2. Permissions &amp; Local Data Handling</h3>
+        <p>
+          All features in BGMExplorer process data exclusively on your device or directly between your
+          Mac and the servers or local-network devices you explicitly choose to connect to:
+        </p>
+        <ul>
+          <li>
+            <strong>Local File System Access:</strong> BGMExplorer accesses local files and folders only
+            to display, preview (via macOS Quick Look), organize, copy, move, rename, or delete items at
+            your direction. Protected macOS directories are accessed only if you explicitly authorize
+            specific folders or grant Full Disk Access in macOS System Settings.
+          </li>
+          <li>
+            <strong>Local Preferences &amp; Saved Profiles:</strong> App settings, pinned Favorites,
+            authorized folder paths, and saved connection/network metadata (hostnames, ports, usernames,
+            and serial settings) are stored locally on your Mac using standard macOS
+            <code>UserDefaults</code>. Passwords are never stored in <code>UserDefaults</code>.
+          </li>
+          <li>
+            <strong>macOS Keychain:</strong> If you choose to save an optional password for SFTP/SCP or
+            network shares (SMB/NFS/AFP/WebDAV), it is stored exclusively in your local
+            <strong>macOS Keychain</strong> via Apple&rsquo;s <code>Security</code> framework.
+          </li>
+          <li>
+            <strong>SSH Keys &amp; Local Shell:</strong> When you use the Connection Manager or embedded
+            terminal, BGMExplorer may read <code>~/.ssh/config</code> and key files in
+            <code>~/.ssh/</code>, run local shell or OpenSSH tools (<code>zsh</code>, <code>ssh</code>,
+            <code>sftp</code>, <code>scp</code>, <code>ssh-keygen</code>, <code>ssh-add</code>), or
+            connect directly to local serial devices (<code>/dev/cu.*</code>). No keys, commands, or
+            terminal output are ever sent to the developer.
+          </li>
+          <li>
+            <strong>Network Shares &amp; LAN File Sharing:</strong> Mounting network computers
+            (SMB, NFS, AFP, WebDAV via macOS <code>NetFS</code>) and running the optional LAN QR File
+            Sharing server (via Apple&rsquo;s <code>Network</code> framework) communicate solely with
+            the hosts or local-network devices you initiate. No traffic passes through any developer
+            infrastructure.
+          </li>
+          <li>
+            <strong>Unused Device Capabilities:</strong> BGMExplorer does not access your camera,
+            microphone, location, contacts, calendar, or cloud accounts, and does not require account
+            registration or sign-in.
+          </li>
+        </ul>
+
+        <h3>3. Third-Party Sharing</h3>
+        <p>
+          Because BGMExplorer does not collect any user data, no information is shared with, sold to,
+          or disclosed to third parties.
+        </p>
+
+        <h3>4. Children&rsquo;s Privacy</h3>
+        <p>
+          BGMExplorer does not knowingly collect personal data from anyone, including children under
+          the age of 13.
+        </p>
+
+        <h3>5. Changes to This Policy</h3>
+        <p>
+          If this Privacy Policy is updated in the future, the revised version will be posted on this
+          page with a new effective date.
+        </p>
+
+        <h3>6. Contact</h3>
+        <p>
+          If you have any questions about this Privacy Policy or how BGMExplorer handles local data,
+          contact:
+        </p>
+        <p>
+          <strong>Fernando Morgado Leitao (aka BigMilk)</strong><br>
+          Email: <a class="email-link" href="mailto:fmleitaobr@gmail.com">fmleitaobr@gmail.com</a>
+        </p>
+      </article>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Fernando Morgado Leitao (aka BigMilk)</span>
+      <a href="index.html">Support</a>
+    </footer>
+  </div>
+</body>
+</html>
